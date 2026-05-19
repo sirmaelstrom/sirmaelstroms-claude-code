@@ -30,3 +30,8 @@ npm-debug.log*
 *.temp
 .archive/
 .serena/
+
+# SQLite WAL/SHM runtime files (skills.db is tracked, these are not)
+*.db-shm
+*.db-wal
+*.db-journal
