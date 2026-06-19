@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Deprecated
+- **Plugin retired (2026-06-18).** No longer maintained. Built-in Claude Code skills and the
+  [heathdev-workshop](https://github.com/sirmaelstrom/heathdev-workshop-plugin) plugin now supersede
+  nearly all of this collection.
+  - Migrated to heathdev-workshop: `dotnet-architect`, `dotnet-performance` agents.
+  - Everything else retired as redundant with built-ins (`deep-research`, `simplify`, `verify`,
+    `security-review`, `commit-commands`) or workshop (`spec`, `review`, `grill-me`,
+    `improve-architecture`, `parallel-explore`). See README for the full mapping.
+
 ## [1.0.4] - 2026-01-20
 
 ### Fixed
