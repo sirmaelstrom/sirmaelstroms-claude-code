@@ -4,12 +4,12 @@
     "name": "sirmaelstrom",
     "contact": "github.com/sirmaelstrom"
   },
-  "description": "Personal .NET/C#/PowerShell-focused Claude Code plugin collection",
+  "description": "[DEPRECATED — superseded by heathdev-workshop] Personal .NET/C#/PowerShell-focused Claude Code plugin collection",
   "plugins": [
     {
       "name": "sirmaelstroms-claude-code",
       "source": "./",
-      "description": "Custom .NET/C#/PowerShell-focused Claude Code plugin collection with slash commands, agents, and automation",
+      "description": "[DEPRECATED — superseded by heathdev-workshop] Custom .NET/C#/PowerShell-focused Claude Code plugin collection",
       "version": "1.0.4",
       "author": {
         "name": "sirmaelstrom",
