@@ -6,7 +6,7 @@
 >
 > When it was built (early 2026), Claude Code lacked first-class equivalents for much of what it
 > provided. Since then, **built-in Claude Code skills** and the
-> **[heathdev-workshop](https://github.com/sirmaelstrom/heathdev-workshop-plugin)** plugin have
+> **[workit](https://github.com/sirmaelstrom/workit)** plugin have
 > superseded nearly all of it. Most of this collection now duplicates capabilities that ship with
 > Claude Code out of the box.
 >
@@ -14,21 +14,21 @@
 
 ## Successor
 
-👉 **[heathdev-workshop-plugin](https://github.com/sirmaelstrom/heathdev-workshop-plugin)** — the
+👉 **[workit](https://github.com/sirmaelstrom/workit)** — the
 canonical personal Claude Code plugin going forward (spec pipeline, review, diagnosis, and the
 migrated .NET agents below).
 
 ## Where everything went
 
 The two genuinely differentiated pieces — the .NET expertise agents — were **migrated to
-heathdev-workshop**:
+workit**:
 
-| Migrated to heathdev-workshop | What it does |
+| Migrated to workit | What it does |
 |---|---|
 | `dotnet-architect` | DDD / Clean Architecture / EF Core / DI design guidance |
 | `dotnet-performance` | Measurement-driven .NET tuning (BenchmarkDotNet, GC, allocations) |
 
-Everything else was **retired as redundant**, because Claude Code or heathdev-workshop now covers it:
+Everything else was **retired as redundant**, because Claude Code or workit now covers it:
 
 | Retired here | Use instead |
 |---|---|
